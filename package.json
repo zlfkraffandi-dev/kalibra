@@ -1,0 +1,20 @@
+{
+  "name": "kalibra",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@fontsource-variable/host-grotesk": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@tauri-apps/cli": "^2.13.0"
+  },
+  "private": true
+}
